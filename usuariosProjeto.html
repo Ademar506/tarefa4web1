@@ -1,0 +1,62 @@
+Formulário para cadastro/edição
+
+Tabela com a lista dos usuários cadastrados. Cada linha deve ter botões para editar e apagar.
+
+<!DOCTYPE html>
+<html lang="pt-br">     
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuários do Projeto</title>
+</head>
+<body>  
+    <header>
+        <h1>Projeto Web</h1>
+        <ul>
+             <li><a href="index.html">Voltar</a></li>
+    </header>
+
+    <section>
+        <h2>Usuários do Projeto</h2>
+        <form action="/cadastrarUsuario" method="post">
+            <label for="nome">Nome do Usuário:</label><br>
+            <input type="text" id="nome" name="nome"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <input type="submit" value="Cadastrar">
+        </form>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João Silva</td>
+                <td>joao.silva@gmail.com</td>
+                <td>
+                    <button>Editar</button>
+                    <button>Apagar</button>
+                </td>
+            </tr>
+             <tr>
+                <td>Maria Oliveira</td>
+                <td>maria.oliveira@gmail.com</td>
+                <td>
+                    <button>Editar</button>
+                    <button>Apagar</button>
+                </td>
+            </tr>   
+        </tbody>
+    </table>    
+    <footer>
+        <p>&copy; 2024 Projeto Web. Todos os direitos reservados.</p>
+    </footer>    
+</body>
